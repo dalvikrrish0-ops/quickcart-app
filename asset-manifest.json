@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/dalvikrrish0-ops/quickcart-app.git/static/css/main.f855e6bc.css",
+    "main.js": "/dalvikrrish0-ops/quickcart-app.git/static/js/main.755e1242.js",
+    "static/js/453.55be05f2.chunk.js": "/dalvikrrish0-ops/quickcart-app.git/static/js/453.55be05f2.chunk.js",
+    "static/media/logo.svg": "/dalvikrrish0-ops/quickcart-app.git/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/dalvikrrish0-ops/quickcart-app.git/index.html",
+    "main.f855e6bc.css.map": "/dalvikrrish0-ops/quickcart-app.git/static/css/main.f855e6bc.css.map",
+    "main.755e1242.js.map": "/dalvikrrish0-ops/quickcart-app.git/static/js/main.755e1242.js.map",
+    "453.55be05f2.chunk.js.map": "/dalvikrrish0-ops/quickcart-app.git/static/js/453.55be05f2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.755e1242.js"
+  ]
+}
